@@ -1,0 +1,16 @@
+services:
+  - type: web
+    name: school-pc-controllers
+    runtime: node
+    plan: free
+    buildCommand: ""
+    startCommand: node server.js
+    envVars:
+      - key: SUPABASE_URL
+        sync: false
+      - key: SUPABASE_ANON_KEY
+        sync: false
+      - key: PC_AGENT_SECRET
+        sync: false
+      - key: DASH_PASSWORD
+        sync: false
