@@ -1,0 +1,13 @@
+{
+  "name": "school-pc-controllers",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Remote PC control + screen viewer dashboard backed by Supabase",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
